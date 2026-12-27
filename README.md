@@ -62,3 +62,4 @@ Set the default segment count to something conservative like four from day one. 
 Star Downloader Pro is a product name referenced for identification only. All trademarks belong to their respective owners. Behavior and interface details can differ between releases, so check the in-app help for the version you are running.
 
 <!-- m:e3cc919533 -->
+
